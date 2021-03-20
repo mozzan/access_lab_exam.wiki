@@ -9,7 +9,7 @@ POST
 <pre>
 uid: Vote uid (unique id for one voting topic)
 token: Vote token (one token for each person)
-option_uid: Vote option (like: agree or disagree)
+option_uid: Vote option uid (it can be linked to an option for a voting topic in database, like: agree or disagree)
 </pre>
 
 ### successful response:
