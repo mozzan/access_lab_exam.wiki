@@ -1,5 +1,5 @@
 ## 1. Vote 
-# url:
+### url:
 localhost:3000/vote_results
 
 ### method:
@@ -60,7 +60,7 @@ Http status: 400
 
 
 ## 2. Current Votes count 
-# url:
+### url:
 localhost:3000/vote_results?uid=T0Lp5_QOZpKC0CEIIC6sQg
 
 ### method:
