@@ -14,7 +14,9 @@ Http status: 200
 ### failed response: 
 Http status: 400
 <pre>
-over limit
+{
+  "message": "over limit"
+}
 </pre>
 
 ### Note:
